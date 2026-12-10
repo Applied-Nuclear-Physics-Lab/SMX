@@ -4,7 +4,6 @@
 [![Build Status](https://github.com/joseviniciusr/SMX/actions/workflows/release.yml/badge.svg)](https://github.com/joseviniciusr/SMX/actions/workflows/release.yml)
 [![Documentation Status](https://readthedocs.org/projects/spectral-model-explainer/badge/?version=latest)](https://spectral-model-explainer.readthedocs.io/en/latest/)
 
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/joseviniciusr/SMX/2e0fee9bd9f18786d33d5250233ddb5006dbd2a1/SMX_final_logo.png" alt="SMX logo" width="560">
 </p>
@@ -13,13 +12,15 @@ This is the official repository for the `spectral-model-explainer` (SMX) library
 
 SMX is a post-hoc, global, model-agnostic framework that explains spectral-based ML classifiers directly in terms of expert-informed spectral zones. It aggregates each zone via PCA, formulates quantile-based logical predicates, estimates their relevance through perturbation experiments within stochastic subsamples, and integrates the results into a directed weighted graph whose global structure is summarized by Local Reaching Centrality. A distinctive feature is threshold spectrum reconstruction, which back-projects each predicate's decision boundary into the original spectral domain in natural measurement units, enabling practitioners to visually compare their spectra against the model-related boundaries.
 
-<p align="center">
+https://github.com/user-attachments/assets/56233e57-5108-4534-8210-11a8c982d2d4
+
+<!-- <p align="center">
   <a href="https://cdn.jsdelivr.net/gh/Applied-Nuclear-Physics-Lab/SMX@1050ca2c5efd359f1ad15eb1bc604599fe58fd32/assets/SMX_explainer_dark_wide_16x9.mp4">
     <img src="https://raw.githubusercontent.com/Applied-Nuclear-Physics-Lab/SMX/main/assets/SMX_explainer_poster.png" alt="SMX in 50 seconds (video)" width="100%">
   </a>
   <br>
   <em>▶ Click the image to watch a 50-second video overview of SMX.</em>
-</p>
+</p> -->
 
 ## Documentation
 

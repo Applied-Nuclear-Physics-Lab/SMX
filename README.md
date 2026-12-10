@@ -14,7 +14,7 @@ This is the official repository for the `spectral-model-explainer` (SMX) library
 SMX is a post-hoc, global, model-agnostic framework that explains spectral-based ML classifiers directly in terms of expert-informed spectral zones. It aggregates each zone via PCA, formulates quantile-based logical predicates, estimates their relevance through perturbation experiments within stochastic subsamples, and integrates the results into a directed weighted graph whose global structure is summarized by Local Reaching Centrality. A distinctive feature is threshold spectrum reconstruction, which back-projects each predicate's decision boundary into the original spectral domain in natural measurement units, enabling practitioners to visually compare their spectra against the model-related boundaries.
 
 <p align="center">
-  <a href="https://github.com/Applied-Nuclear-Physics-Lab/SMX/blob/main/assets/SMX_explainer_dark_wide_16x9.mp4">
+  <a href="https://cdn.jsdelivr.net/gh/Applied-Nuclear-Physics-Lab/SMX@1050ca2c5efd359f1ad15eb1bc604599fe58fd32/assets/SMX_explainer_dark_wide_16x9.mp4">
     <img src="https://raw.githubusercontent.com/Applied-Nuclear-Physics-Lab/SMX/main/assets/SMX_explainer_poster.png" alt="SMX in 50 seconds (video)" width="100%">
   </a>
   <br>

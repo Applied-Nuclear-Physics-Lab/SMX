@@ -13,6 +13,14 @@ This is the official repository for the `spectral-model-explainer` (SMX) library
 
 SMX is a post-hoc, global, model-agnostic framework that explains spectral-based ML classifiers directly in terms of expert-informed spectral zones. It aggregates each zone via PCA, formulates quantile-based logical predicates, estimates their relevance through perturbation experiments within stochastic subsamples, and integrates the results into a directed weighted graph whose global structure is summarized by Local Reaching Centrality. A distinctive feature is threshold spectrum reconstruction, which back-projects each predicate's decision boundary into the original spectral domain in natural measurement units, enabling practitioners to visually compare their spectra against the model-related boundaries.
 
+<p align="center">
+  <a href="https://github.com/Applied-Nuclear-Physics-Lab/SMX/blob/main/assets/SMX_explainer_dark_wide_16x9.mp4">
+    <img src="https://raw.githubusercontent.com/Applied-Nuclear-Physics-Lab/SMX/main/assets/SMX_explainer_poster.png" alt="SMX in 50 seconds (video)" width="100%">
+  </a>
+  <br>
+  <em>▶ Click the image to watch a 50-second video overview of SMX.</em>
+</p>
+
 ## Documentation
 
 Read the latest documentation at https://spectral-model-explainer.readthedocs.io/.
@@ -413,17 +421,20 @@ For a complete, executable walkthrough with synthetic data and visualization out
 
 ## Citation
 
-If you use SMX in your research, please cite:
+If you use SMX in your research, please cite the paper published in *Engineering Applications of Artificial Intelligence*:
+
+> Ribeiro, J. V., Barbon Junior, S., Figueira Gonçalves, R., & Melquiades, F. L. (2027). Spectral Model eXplainer: A chemically-grounded explainability framework for spectral-based machine learning models. *Engineering Applications of Artificial Intelligence*, 189, 116805. [https://doi.org/10.1016/j.engappai.2026.116805](https://doi.org/10.1016/j.engappai.2026.116805)
 
 ```bibtex
-@misc{ribeiro2026spectralmodelexplainer,
-      title={Spectral Model eXplainer: a chemically-grounded explainability framework for spectral-based machine learning models},
-      author={Jose Vinicius Ribeiro and Rafael Figueira Goncalves and Fabio Luiz Melquiades and Sylvio Barbon Junior},
-      year={2026},
-      eprint={2605.02684},
-      archivePrefix={arXiv},
-      primaryClass={cs.LG},
-      url={https://arxiv.org/abs/2605.02684},
+@article{ribeiro2027spectral,
+  title   = {{Spectral Model eXplainer}: A chemically-grounded explainability framework for spectral-based machine learning models},
+  author  = {Ribeiro, Jos{\'e} Vin{\'\i}cius and Barbon Junior, Sylvio and Figueira Gon{\c{c}}alves, Rafael and Melquiades, F{\'a}bio Luiz},
+  journal = {Engineering Applications of Artificial Intelligence},
+  volume  = {189},
+  pages   = {116805},
+  year    = {2027},
+  doi     = {10.1016/j.engappai.2026.116805},
+  url     = {https://doi.org/10.1016/j.engappai.2026.116805}
 }
 ```
 
